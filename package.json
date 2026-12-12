@@ -1,0 +1,16 @@
+{
+  "name": "quay-recorder",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.22.2",
+    "npm": "11.19.1"
+  },
+  "packageManager": "npm@11.19.1",
+  "scripts": {
+    "build": "node desk.js check",
+    "test": "node --test --test-concurrency=1 tests/*.test.js",
+    "demo": "node desk.js compare samples/day.json samples/diversion.json"
+  }
+}

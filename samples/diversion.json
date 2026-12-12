@@ -1,0 +1,68 @@
+{
+  "name": "pier7-divert",
+  "capacity": [
+    1,
+    2,
+    1
+  ],
+  "jobs": [
+    {
+      "box": "A01",
+      "at": 0,
+      "lane": 0,
+      "weight": 20,
+      "jam": [
+        0
+      ]
+    },
+    {
+      "box": "B02",
+      "at": 4,
+      "lane": 0,
+      "weight": 31,
+      "scan": "blur"
+    },
+    {
+      "box": "C03",
+      "at": 10,
+      "lane": 1,
+      "weight": 65
+    },
+    {
+      "box": "D04",
+      "at": 12,
+      "lane": 1,
+      "weight": 40,
+      "jam": [
+        1
+      ]
+    },
+    {
+      "box": "A01",
+      "at": 40,
+      "action": "collect"
+    },
+    {
+      "box": "E05",
+      "at": 50,
+      "lane": 2,
+      "weight": 24,
+      "blocked": [
+        2
+      ]
+    },
+    {
+      "box": "F06",
+      "at": 70,
+      "lane": 2,
+      "weight": 60,
+      "scan": "bad"
+    },
+    {
+      "box": "G07",
+      "at": 80,
+      "lane": 0,
+      "weight": 200
+    }
+  ]
+}
